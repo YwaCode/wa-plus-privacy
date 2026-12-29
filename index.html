@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WA+ 隐私政策</title>
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 32px 16px 56px;
+    background: #f5f7fa;
+    color: #1f2937;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", "PingFang SC", "Hiragino Sans GB", Arial, sans-serif;
+    line-height: 1.85;
+    font-size: 16px;
+  }
+  main {
+    max-width: 860px;
+    margin: 0 auto;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+    padding: 40px 44px 36px;
+    box-shadow: 0 6px 24px rgba(15, 23, 42, 0.06);
+  }
+  h1 {
+    margin: 0 0 8px;
+    font-size: 30px;
+    line-height: 1.3;
+    color: #0f172a;
+  }
+  .meta {
+    margin: 0 0 24px;
+    color: #6b7280;
+    font-size: 14px;
+    line-height: 1.7;
+  }
+  h2 {
+    margin: 32px 0 12px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid #eef2f7;
+    font-size: 20px;
+    line-height: 1.4;
+    color: #0f172a;
+  }
+  p { margin: 10px 0; }
+  ul { margin: 10px 0; padding-left: 1.4em; }
+  li { margin: 8px 0; }
+  code {
+    padding: 1px 6px;
+    border-radius: 5px;
+    background: #f3f4f6;
+    color: #111827;
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 0.92em;
+  }
+  a { color: #2563eb; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  hr { margin: 32px 0 16px; border: 0; border-top: 1px solid #eef2f7; }
+  .footer { margin: 0; color: #9ca3af; font-size: 13px; }
+  @media (max-width: 640px) {
+    body { padding: 16px 10px 32px; }
+    main { padding: 24px 18px 22px; border-radius: 10px; }
+    h1 { font-size: 24px; }
+    h2 { font-size: 18px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>WA+ 隐私政策</h1>
+  <p class="meta">更新日期：2026年12月29日<br>生效日期：2026年12月29日</p>
+
+  <p>本隐私政策适用于由 <strong>YwaCode</strong>（以下简称“我们”）开发并运营的 <strong>WA+</strong> 安卓应用（应用包名：<code>com.ywacode.waplus</code>，以下简称“本应用”）。我们重视你的个人信息与隐私保护。本应用是一款面向开发者与技术人员的通信调试与设备控制工具，采用<strong>本地优先</strong>的设计。请在使用前仔细阅读本政策。</p>
+
+  <h2>一、我们收集和使用哪些信息</h2>
+  <p>本应用不要求你注册云端账号，也不设有由我们运营的用户数据服务器。使用过程中产生的数据主要保存在你的设备本地：</p>
+  <ul>
+    <li><strong>账号信息</strong>：你在本应用内注册 / 登录的账号、昵称、个性签名和头像，仅保存在设备本地的应用私有目录（<code>accounts.json</code> 及 <code>avatars/</code> 目录），不会上传至我们的服务器。</li>
+    <li><strong>头像图片</strong>：当你主动从系统相册选择头像时，本应用仅读取你所选的图片，并在本地裁剪为头像保存；不会浏览、收集或上传相册中的其他图片。</li>
+    <li><strong>通信与调试数据</strong>：你在通信页、调试页和手柄控制台主动输入、发送或接收的文本、指令、波形数据等，仅在你的设备与你指定的对端设备之间直接传输，不经过我们的服务器。接收缓存、控件配置、手柄布局、波形通道绑定等仅保存在设备本地。</li>
+    <li><strong>设置与本地记录</strong>：深浅色模式等设置保存在设备本地。</li>
+  </ul>
+  <p>我们不会收集你的通讯录、短信、通话记录、精确位置、IMEI 等设备标识信息，也不会将这些信息用于广告或商业画像。你可以随时在应用的“设置”中使用“清空本地数据”删除本机保存的账号、头像、调试控件、手柄面板、波形通道绑定和接收缓存，或通过卸载应用删除全部本地数据。</p>
+
+  <h2>二、设备权限及用途</h2>
+  <p>为实现核心功能，本应用会在你使用相关功能时申请或使用以下系统权限：</p>
+  <ul>
+    <li><strong>网络权限（INTERNET、ACCESS_NETWORK_STATE）</strong>：用于 TCP 客户端、TCP 服务端、UDP 通信以及检测网络状态。你主动连接的对端地址由你自行填写。</li>
+    <li><strong>蓝牙权限（BLUETOOTH、BLUETOOTH_ADMIN、BLUETOOTH_SCAN、BLUETOOTH_CONNECT）</strong>：用于搜索、配对、连接经典蓝牙 SPP / RFCOMM 设备并进行数据收发。其中 BLUETOOTH_SCAN 声明为“不用于定位”。</li>
+    <li><strong>位置权限（ACCESS_FINE_LOCATION，仅 Android 11 及以下系统）</strong>：在 Android 12 以下系统中，系统要求开启位置权限才能进行蓝牙设备扫描；本应用不会将位置权限用于获取、记录或上传你的地理位置。</li>
+    <li><strong>相册 / 图片选择</strong>：仅在你主动选择头像时，通过系统图片选择能力读取你选中的图片，不申请读取整个相册的权限。</li>
+  </ul>
+  <p>上述权限均需你授权后使用；你可以随时在系统“设置—应用—WA+—权限”中关闭相关权限，关闭后对应功能可能无法使用，但不影响其他功能。</p>
+
+  <h2>三、信息的共享、转让与公开披露</h2>
+  <ul>
+    <li>我们不会向任何第三方出售、出租你的个人信息。</li>
+    <li>本应用未接入广告、统计分析或其他会收集个人信息的第三方 SDK。</li>
+    <li>你在使用通信 / 调试功能时发送的数据，只会直接传输给你主动选择的对端设备或网络地址，我们不会截取、存储或共享这些数据。</li>
+    <li>除法律法规要求的除外情形外，我们不会公开披露你的个人信息。</li>
+  </ul>
+
+  <h2>四、信息的存储与保护</h2>
+  <ul>
+    <li>你的账号、头像、调试配置等数据保存在设备上的应用私有目录中，由操作系统沙箱保护；本应用不会主动将这些数据上传至任何远程服务器。</li>
+    <li>传输到蓝牙 / 网络对端的数据安全性取决于你所使用的网络环境和对端设备，请勿在不信任的网络中传输敏感信息。</li>
+    <li>当你在设置中“清空本地数据”或卸载本应用后，相应的本地数据将被删除。若设备开启了系统备份功能，数据备份由操作系统按其设置处理，我们无法访问。</li>
+  </ul>
+
+  <h2>五、未成年人保护</h2>
+  <p>本应用主要面向具备通信调试与设备控制需求的开发者及技术人员，并非专门面向儿童设计。若未成年人使用本应用，应在监护人的同意与指导下进行。</p>
+
+  <h2>六、本隐私政策的更新</h2>
+  <p>我们可能会根据功能变化或合规要求更新本政策。更新后的政策将在本页面公布并标注更新日期；如更新内容涉及你的权利或个人信息处理方式的重大变化，我们会以合理方式提示。你继续使用本应用即表示同意更新后的政策。</p>
+
+  <h2>七、联系我们</h2>
+  <p>如你对本隐私政策或个人信息处理有任何疑问、意见或投诉，可以通过以下方式联系我们：</p>
+  <ul>
+    <li>开发者：YwaCode</li>
+    <li>联系邮箱：<a href="mailto:1513019038@qq.com">1513019038@qq.com</a></li>
+    <li>GitHub：<a href="https://github.com/YwaCode" target="_blank" rel="noopener">https://github.com/YwaCode</a></li>
+  </ul>
+  <p>我们会在收到你的请求后尽快处理并回复。</p>
+
+  <hr>
+  <p class="footer">本页面为 WA+ 应用隐私政策页面，用于向用户说明本应用的信息处理规则。</p>
+</main>
+</body>
+</html>
